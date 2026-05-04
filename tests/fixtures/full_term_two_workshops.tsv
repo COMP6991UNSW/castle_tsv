@@ -1,0 +1,145 @@
+COURSE_CODE	CASUAL_ZID	CASUAL_NAME	ACTIVITY_DESCRIPTION	WEEKS	VARIATION_HOURS	PAYCODE
+COMP9999	1111111	Alice Smith	T16A workshop	1	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	W13A workshop	1	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	Prep	1	1 hours	PAY DMPR STD
+COMP9999	1111111	Alice Smith	Weekly meeting	1	1 hours	PAY MTG STD
+COMP9999	1111111	Alice Smith	T16A workshop	2	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	W13A workshop	2	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	Prep	2	1 hours	PAY DMPR STD
+COMP9999	1111111	Alice Smith	Weekly meeting	2	1 hours	PAY MTG STD
+COMP9999	1111111	Alice Smith	T16A workshop	3	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	W13A workshop	3	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	Prep	3	1 hours	PAY DMPR STD
+COMP9999	1111111	Alice Smith	Weekly meeting	3	1 hours	PAY MTG STD
+COMP9999	1111111	Alice Smith	T16A workshop	4	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	W13A workshop	4	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	Prep	4	1 hours	PAY DMPR STD
+COMP9999	1111111	Alice Smith	Weekly meeting	4	1 hours	PAY MTG STD
+COMP9999	1111111	Alice Smith	T16A workshop	5	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	W13A workshop	5	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	Prep	5	1 hours	PAY DMPR STD
+COMP9999	1111111	Alice Smith	Weekly meeting	5	1 hours	PAY MTG STD
+COMP9999	1111111	Alice Smith	T16A workshop	7	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	W13A workshop	7	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	Prep	7	1 hours	PAY DMPR STD
+COMP9999	1111111	Alice Smith	Weekly meeting	7	1 hours	PAY MTG STD
+COMP9999	1111111	Alice Smith	T16A workshop	8	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	W13A workshop	8	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	Prep	8	1 hours	PAY DMPR STD
+COMP9999	1111111	Alice Smith	Weekly meeting	8	1 hours	PAY MTG STD
+COMP9999	1111111	Alice Smith	T16A workshop	9	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	W13A workshop	9	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	Prep	9	1 hours	PAY DMPR STD
+COMP9999	1111111	Alice Smith	Weekly meeting	9	1 hours	PAY MTG STD
+COMP9999	1111111	Alice Smith	T16A workshop	10	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	W13A workshop	10	2 hours	PAY DEMO
+COMP9999	1111111	Alice Smith	Prep	10	1 hours	PAY DMPR STD
+COMP9999	1111111	Alice Smith	Weekly meeting	10	1 hours	PAY MTG STD
+COMP9999	2222222	Bob Jones	T16A workshop	1	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	T16B workshop	1	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	Prep	1	1 hours	PAY DMPR STD
+COMP9999	2222222	Bob Jones	Weekly meeting	1	1 hours	PAY MTG STD
+COMP9999	2222222	Bob Jones	T16A workshop	2	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	T16B workshop	2	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	Prep	2	1 hours	PAY DMPR STD
+COMP9999	2222222	Bob Jones	Weekly meeting	2	1 hours	PAY MTG STD
+COMP9999	2222222	Bob Jones	T16A workshop	3	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	T16B workshop	3	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	Prep	3	1 hours	PAY DMPR STD
+COMP9999	2222222	Bob Jones	Weekly meeting	3	1 hours	PAY MTG STD
+COMP9999	2222222	Bob Jones	T16A workshop	4	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	T16B workshop	4	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	Prep	4	1 hours	PAY DMPR STD
+COMP9999	2222222	Bob Jones	Weekly meeting	4	1 hours	PAY MTG STD
+COMP9999	2222222	Bob Jones	T16A workshop	5	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	T16B workshop	5	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	Prep	5	1 hours	PAY DMPR STD
+COMP9999	2222222	Bob Jones	Weekly meeting	5	1 hours	PAY MTG STD
+COMP9999	2222222	Bob Jones	T16A workshop	7	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	T16B workshop	7	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	Prep	7	1 hours	PAY DMPR STD
+COMP9999	2222222	Bob Jones	Weekly meeting	7	1 hours	PAY MTG STD
+COMP9999	2222222	Bob Jones	T16A workshop	8	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	T16B workshop	8	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	Prep	8	1 hours	PAY DMPR STD
+COMP9999	2222222	Bob Jones	Weekly meeting	8	1 hours	PAY MTG STD
+COMP9999	2222222	Bob Jones	T16A workshop	9	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	T16B workshop	9	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	Prep	9	1 hours	PAY DMPR STD
+COMP9999	2222222	Bob Jones	Weekly meeting	9	1 hours	PAY MTG STD
+COMP9999	2222222	Bob Jones	T16A workshop	10	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	T16B workshop	10	2 hours	PAY DEMO
+COMP9999	2222222	Bob Jones	Prep	10	1 hours	PAY DMPR STD
+COMP9999	2222222	Bob Jones	Weekly meeting	10	1 hours	PAY MTG STD
+COMP9999	3333333	Carol White	W13A workshop	1	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	W13B workshop	1	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	Prep	1	1 hours	PAY DMPR STD
+COMP9999	3333333	Carol White	Weekly meeting	1	1 hours	PAY MTG STD
+COMP9999	3333333	Carol White	W13A workshop	2	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	W13B workshop	2	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	Prep	2	1 hours	PAY DMPR STD
+COMP9999	3333333	Carol White	Weekly meeting	2	1 hours	PAY MTG STD
+COMP9999	3333333	Carol White	W13A workshop	3	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	W13B workshop	3	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	Prep	3	1 hours	PAY DMPR STD
+COMP9999	3333333	Carol White	Weekly meeting	3	1 hours	PAY MTG STD
+COMP9999	3333333	Carol White	W13A workshop	4	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	W13B workshop	4	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	Prep	4	1 hours	PAY DMPR STD
+COMP9999	3333333	Carol White	Weekly meeting	4	1 hours	PAY MTG STD
+COMP9999	3333333	Carol White	W13A workshop	5	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	W13B workshop	5	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	Prep	5	1 hours	PAY DMPR STD
+COMP9999	3333333	Carol White	Weekly meeting	5	1 hours	PAY MTG STD
+COMP9999	3333333	Carol White	W13A workshop	7	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	W13B workshop	7	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	Prep	7	1 hours	PAY DMPR STD
+COMP9999	3333333	Carol White	Weekly meeting	7	1 hours	PAY MTG STD
+COMP9999	3333333	Carol White	W13A workshop	8	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	W13B workshop	8	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	Prep	8	1 hours	PAY DMPR STD
+COMP9999	3333333	Carol White	Weekly meeting	8	1 hours	PAY MTG STD
+COMP9999	3333333	Carol White	W13A workshop	9	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	W13B workshop	9	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	Prep	9	1 hours	PAY DMPR STD
+COMP9999	3333333	Carol White	Weekly meeting	9	1 hours	PAY MTG STD
+COMP9999	3333333	Carol White	W13A workshop	10	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	W13B workshop	10	2 hours	PAY DEMO
+COMP9999	3333333	Carol White	Prep	10	1 hours	PAY DMPR STD
+COMP9999	3333333	Carol White	Weekly meeting	10	1 hours	PAY MTG STD
+COMP9999	4444444	Dan Brown	T16B workshop	1	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	W13B workshop	1	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	Prep	1	1 hours	PAY DMPR STD
+COMP9999	4444444	Dan Brown	Weekly meeting	1	1 hours	PAY MTG STD
+COMP9999	4444444	Dan Brown	T16B workshop	2	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	W13B workshop	2	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	Prep	2	1 hours	PAY DMPR STD
+COMP9999	4444444	Dan Brown	Weekly meeting	2	1 hours	PAY MTG STD
+COMP9999	4444444	Dan Brown	T16B workshop	3	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	W13B workshop	3	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	Prep	3	1 hours	PAY DMPR STD
+COMP9999	4444444	Dan Brown	Weekly meeting	3	1 hours	PAY MTG STD
+COMP9999	4444444	Dan Brown	T16B workshop	4	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	W13B workshop	4	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	Prep	4	1 hours	PAY DMPR STD
+COMP9999	4444444	Dan Brown	Weekly meeting	4	1 hours	PAY MTG STD
+COMP9999	4444444	Dan Brown	T16B workshop	5	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	W13B workshop	5	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	Prep	5	1 hours	PAY DMPR STD
+COMP9999	4444444	Dan Brown	Weekly meeting	5	1 hours	PAY MTG STD
+COMP9999	4444444	Dan Brown	T16B workshop	7	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	W13B workshop	7	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	Prep	7	1 hours	PAY DMPR STD
+COMP9999	4444444	Dan Brown	Weekly meeting	7	1 hours	PAY MTG STD
+COMP9999	4444444	Dan Brown	T16B workshop	8	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	W13B workshop	8	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	Prep	8	1 hours	PAY DMPR STD
+COMP9999	4444444	Dan Brown	Weekly meeting	8	1 hours	PAY MTG STD
+COMP9999	4444444	Dan Brown	T16B workshop	9	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	W13B workshop	9	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	Prep	9	1 hours	PAY DMPR STD
+COMP9999	4444444	Dan Brown	Weekly meeting	9	1 hours	PAY MTG STD
+COMP9999	4444444	Dan Brown	T16B workshop	10	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	W13B workshop	10	2 hours	PAY DEMO
+COMP9999	4444444	Dan Brown	Prep	10	1 hours	PAY DMPR STD
+COMP9999	4444444	Dan Brown	Weekly meeting	10	1 hours	PAY MTG STD

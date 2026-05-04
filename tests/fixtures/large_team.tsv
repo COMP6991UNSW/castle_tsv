@@ -1,0 +1,241 @@
+COURSE_CODE	CASUAL_ZID	CASUAL_NAME	ACTIVITY_DESCRIPTION	WEEKS	VARIATION_HOURS	PAYCODE
+COMP1234	1000001	Ada Lovelace	M09A workshop	1	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	M13A workshop	1	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	Prep	1	1 hours	PAY DMPR STD
+COMP1234	1000001	Ada Lovelace	Weekly meeting	1	1 hours	PAY MTG STD
+COMP1234	1000001	Ada Lovelace	M09A workshop	2	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	M13A workshop	2	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	Prep	2	1 hours	PAY DMPR STD
+COMP1234	1000001	Ada Lovelace	Weekly meeting	2	1 hours	PAY MTG STD
+COMP1234	1000001	Ada Lovelace	M09A workshop	3	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	M13A workshop	3	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	Prep	3	1 hours	PAY DMPR STD
+COMP1234	1000001	Ada Lovelace	Weekly meeting	3	1 hours	PAY MTG STD
+COMP1234	1000001	Ada Lovelace	M09A workshop	4	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	M13A workshop	4	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	Prep	4	1 hours	PAY DMPR STD
+COMP1234	1000001	Ada Lovelace	Weekly meeting	4	1 hours	PAY MTG STD
+COMP1234	1000001	Ada Lovelace	M09A workshop	5	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	M13A workshop	5	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	Prep	5	1 hours	PAY DMPR STD
+COMP1234	1000001	Ada Lovelace	Weekly meeting	5	1 hours	PAY MTG STD
+COMP1234	1000001	Ada Lovelace	Assign1 marking	6	3 hours	PAY MARK STD
+COMP1234	1000001	Ada Lovelace	M09A workshop	7	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	M13A workshop	7	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	Prep	7	1 hours	PAY DMPR STD
+COMP1234	1000001	Ada Lovelace	Assign1 marking	7	3 hours	PAY MARK STD
+COMP1234	1000001	Ada Lovelace	Weekly meeting	7	1 hours	PAY MTG STD
+COMP1234	1000001	Ada Lovelace	M09A workshop	8	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	M13A workshop	8	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	Prep	8	1 hours	PAY DMPR STD
+COMP1234	1000001	Ada Lovelace	Weekly meeting	8	1 hours	PAY MTG STD
+COMP1234	1000001	Ada Lovelace	M09A workshop	9	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	M13A workshop	9	2 hours	PAY DEMO
+COMP1234	1000001	Ada Lovelace	Prep	9	1 hours	PAY DMPR STD
+COMP1234	1000001	Ada Lovelace	Weekly meeting	9	1 hours	PAY MTG STD
+COMP1234	1000003	Alan Turing	M13A workshop	1	2 hours	PAY DEMO
+COMP1234	1000003	Alan Turing	Prep	1	1 hours	PAY DMPR STD
+COMP1234	1000003	Alan Turing	Weekly meeting	1	1 hours	PAY MTG STD
+COMP1234	1000003	Alan Turing	M13A workshop	2	2 hours	PAY DEMO
+COMP1234	1000003	Alan Turing	Prep	2	1 hours	PAY DMPR STD
+COMP1234	1000003	Alan Turing	Weekly meeting	2	1 hours	PAY MTG STD
+COMP1234	1000003	Alan Turing	M13A workshop	3	2 hours	PAY DEMO
+COMP1234	1000003	Alan Turing	Prep	3	1 hours	PAY DMPR STD
+COMP1234	1000003	Alan Turing	Weekly meeting	3	1 hours	PAY MTG STD
+COMP1234	1000003	Alan Turing	M13A workshop	4	2 hours	PAY DEMO
+COMP1234	1000003	Alan Turing	Prep	4	1 hours	PAY DMPR STD
+COMP1234	1000003	Alan Turing	Weekly meeting	4	1 hours	PAY MTG STD
+COMP1234	1000003	Alan Turing	M13A workshop	5	2 hours	PAY DEMO
+COMP1234	1000003	Alan Turing	Prep	5	1 hours	PAY DMPR STD
+COMP1234	1000003	Alan Turing	Weekly meeting	5	1 hours	PAY MTG STD
+COMP1234	1000003	Alan Turing	Assign1 marking	6	3 hours	PAY MARK STD
+COMP1234	1000003	Alan Turing	M13A workshop	7	2 hours	PAY DEMO
+COMP1234	1000003	Alan Turing	Prep	7	1 hours	PAY DMPR STD
+COMP1234	1000003	Alan Turing	Assign1 marking	7	3 hours	PAY MARK STD
+COMP1234	1000003	Alan Turing	Weekly meeting	7	1 hours	PAY MTG STD
+COMP1234	1000003	Alan Turing	M13A workshop	8	2 hours	PAY DEMO
+COMP1234	1000003	Alan Turing	Prep	8	1 hours	PAY DMPR STD
+COMP1234	1000003	Alan Turing	Weekly meeting	8	1 hours	PAY MTG STD
+COMP1234	1000003	Alan Turing	M13A workshop	9	2 hours	PAY DEMO
+COMP1234	1000003	Alan Turing	Prep	9	1 hours	PAY DMPR STD
+COMP1234	1000003	Alan Turing	Weekly meeting	9	1 hours	PAY MTG STD
+COMP1234	1000005	Barbara Liskov	T09A workshop	1	2 hours	PAY DEMO
+COMP1234	1000005	Barbara Liskov	Prep	1	1 hours	PAY DMPR STD
+COMP1234	1000005	Barbara Liskov	Weekly meeting	1	1 hours	PAY MTG STD
+COMP1234	1000005	Barbara Liskov	T09A workshop	2	2 hours	PAY DEMO
+COMP1234	1000005	Barbara Liskov	Prep	2	1 hours	PAY DMPR STD
+COMP1234	1000005	Barbara Liskov	Weekly meeting	2	1 hours	PAY MTG STD
+COMP1234	1000005	Barbara Liskov	T09A workshop	3	2 hours	PAY DEMO
+COMP1234	1000005	Barbara Liskov	Prep	3	1 hours	PAY DMPR STD
+COMP1234	1000005	Barbara Liskov	Weekly meeting	3	1 hours	PAY MTG STD
+COMP1234	1000005	Barbara Liskov	T09A workshop	4	2 hours	PAY DEMO
+COMP1234	1000005	Barbara Liskov	Prep	4	1 hours	PAY DMPR STD
+COMP1234	1000005	Barbara Liskov	Weekly meeting	4	1 hours	PAY MTG STD
+COMP1234	1000005	Barbara Liskov	T09A workshop	5	2 hours	PAY DEMO
+COMP1234	1000005	Barbara Liskov	Prep	5	1 hours	PAY DMPR STD
+COMP1234	1000005	Barbara Liskov	Weekly meeting	5	1 hours	PAY MTG STD
+COMP1234	1000005	Barbara Liskov	Assign1 marking	6	3 hours	PAY MARK STD
+COMP1234	1000005	Barbara Liskov	T09A workshop	7	2 hours	PAY DEMO
+COMP1234	1000005	Barbara Liskov	Prep	7	1 hours	PAY DMPR STD
+COMP1234	1000005	Barbara Liskov	Assign1 marking	7	3 hours	PAY MARK STD
+COMP1234	1000005	Barbara Liskov	Weekly meeting	7	1 hours	PAY MTG STD
+COMP1234	1000005	Barbara Liskov	T09A workshop	8	2 hours	PAY DEMO
+COMP1234	1000005	Barbara Liskov	Prep	8	1 hours	PAY DMPR STD
+COMP1234	1000005	Barbara Liskov	Weekly meeting	8	1 hours	PAY MTG STD
+COMP1234	1000005	Barbara Liskov	T09A workshop	9	2 hours	PAY DEMO
+COMP1234	1000005	Barbara Liskov	Prep	9	1 hours	PAY DMPR STD
+COMP1234	1000005	Barbara Liskov	Weekly meeting	9	1 hours	PAY MTG STD
+COMP1234	1000006	Dennis Ritchie	T13A workshop	1	2 hours	PAY DEMO
+COMP1234	1000006	Dennis Ritchie	Prep	1	1 hours	PAY DMPR STD
+COMP1234	1000006	Dennis Ritchie	Weekly meeting	1	1 hours	PAY MTG STD
+COMP1234	1000006	Dennis Ritchie	T13A workshop	2	2 hours	PAY DEMO
+COMP1234	1000006	Dennis Ritchie	Prep	2	1 hours	PAY DMPR STD
+COMP1234	1000006	Dennis Ritchie	Weekly meeting	2	1 hours	PAY MTG STD
+COMP1234	1000006	Dennis Ritchie	T13A workshop	3	2 hours	PAY DEMO
+COMP1234	1000006	Dennis Ritchie	Prep	3	1 hours	PAY DMPR STD
+COMP1234	1000006	Dennis Ritchie	Weekly meeting	3	1 hours	PAY MTG STD
+COMP1234	1000006	Dennis Ritchie	T13A workshop	4	2 hours	PAY DEMO
+COMP1234	1000006	Dennis Ritchie	Prep	4	1 hours	PAY DMPR STD
+COMP1234	1000006	Dennis Ritchie	Weekly meeting	4	1 hours	PAY MTG STD
+COMP1234	1000006	Dennis Ritchie	T13A workshop	5	2 hours	PAY DEMO
+COMP1234	1000006	Dennis Ritchie	Prep	5	1 hours	PAY DMPR STD
+COMP1234	1000006	Dennis Ritchie	Weekly meeting	5	1 hours	PAY MTG STD
+COMP1234	1000006	Dennis Ritchie	Assign1 marking	6	3 hours	PAY MARK STD
+COMP1234	1000006	Dennis Ritchie	T13A workshop	7	2 hours	PAY DEMO
+COMP1234	1000006	Dennis Ritchie	Prep	7	1 hours	PAY DMPR STD
+COMP1234	1000006	Dennis Ritchie	Assign1 marking	7	3 hours	PAY MARK STD
+COMP1234	1000006	Dennis Ritchie	Weekly meeting	7	1 hours	PAY MTG STD
+COMP1234	1000006	Dennis Ritchie	T13A workshop	8	2 hours	PAY DEMO
+COMP1234	1000006	Dennis Ritchie	Prep	8	1 hours	PAY DMPR STD
+COMP1234	1000006	Dennis Ritchie	Weekly meeting	8	1 hours	PAY MTG STD
+COMP1234	1000006	Dennis Ritchie	T13A workshop	9	2 hours	PAY DEMO
+COMP1234	1000006	Dennis Ritchie	Prep	9	1 hours	PAY DMPR STD
+COMP1234	1000006	Dennis Ritchie	Weekly meeting	9	1 hours	PAY MTG STD
+COMP1234	1000002	Grace Hopper	M09A workshop	1	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	W13A workshop	1	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	Prep	1	1 hours	PAY DMPR STD
+COMP1234	1000002	Grace Hopper	Weekly meeting	1	1 hours	PAY MTG STD
+COMP1234	1000002	Grace Hopper	M09A workshop	2	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	W13A workshop	2	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	Prep	2	1 hours	PAY DMPR STD
+COMP1234	1000002	Grace Hopper	Weekly meeting	2	1 hours	PAY MTG STD
+COMP1234	1000002	Grace Hopper	M09A workshop	3	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	W13A workshop	3	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	Prep	3	1 hours	PAY DMPR STD
+COMP1234	1000002	Grace Hopper	Weekly meeting	3	1 hours	PAY MTG STD
+COMP1234	1000002	Grace Hopper	M09A workshop	4	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	W13A workshop	4	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	Prep	4	1 hours	PAY DMPR STD
+COMP1234	1000002	Grace Hopper	Weekly meeting	4	1 hours	PAY MTG STD
+COMP1234	1000002	Grace Hopper	M09A workshop	5	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	W13A workshop	5	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	Prep	5	1 hours	PAY DMPR STD
+COMP1234	1000002	Grace Hopper	Weekly meeting	5	1 hours	PAY MTG STD
+COMP1234	1000002	Grace Hopper	Assign1 marking	6	3 hours	PAY MARK STD
+COMP1234	1000002	Grace Hopper	M09A workshop	7	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	W13A workshop	7	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	Prep	7	1 hours	PAY DMPR STD
+COMP1234	1000002	Grace Hopper	Assign1 marking	7	3 hours	PAY MARK STD
+COMP1234	1000002	Grace Hopper	Weekly meeting	7	1 hours	PAY MTG STD
+COMP1234	1000002	Grace Hopper	M09A workshop	8	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	W13A workshop	8	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	Prep	8	1 hours	PAY DMPR STD
+COMP1234	1000002	Grace Hopper	Weekly meeting	8	1 hours	PAY MTG STD
+COMP1234	1000002	Grace Hopper	M09A workshop	9	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	W13A workshop	9	2 hours	PAY DEMO
+COMP1234	1000002	Grace Hopper	Prep	9	1 hours	PAY DMPR STD
+COMP1234	1000002	Grace Hopper	Weekly meeting	9	1 hours	PAY MTG STD
+COMP1234	1000004	John Backus	T09A workshop	1	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	T13A workshop	1	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	Prep	1	1 hours	PAY DMPR STD
+COMP1234	1000004	John Backus	Weekly meeting	1	1 hours	PAY MTG STD
+COMP1234	1000004	John Backus	T09A workshop	2	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	T13A workshop	2	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	Prep	2	1 hours	PAY DMPR STD
+COMP1234	1000004	John Backus	Weekly meeting	2	1 hours	PAY MTG STD
+COMP1234	1000004	John Backus	T09A workshop	3	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	T13A workshop	3	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	Prep	3	1 hours	PAY DMPR STD
+COMP1234	1000004	John Backus	Weekly meeting	3	1 hours	PAY MTG STD
+COMP1234	1000004	John Backus	T09A workshop	4	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	T13A workshop	4	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	Prep	4	1 hours	PAY DMPR STD
+COMP1234	1000004	John Backus	Weekly meeting	4	1 hours	PAY MTG STD
+COMP1234	1000004	John Backus	T09A workshop	5	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	T13A workshop	5	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	Prep	5	1 hours	PAY DMPR STD
+COMP1234	1000004	John Backus	Weekly meeting	5	1 hours	PAY MTG STD
+COMP1234	1000004	John Backus	Assign1 marking	6	3 hours	PAY MARK STD
+COMP1234	1000004	John Backus	T09A workshop	7	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	T13A workshop	7	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	Prep	7	1 hours	PAY DMPR STD
+COMP1234	1000004	John Backus	Assign1 marking	7	3 hours	PAY MARK STD
+COMP1234	1000004	John Backus	Weekly meeting	7	1 hours	PAY MTG STD
+COMP1234	1000004	John Backus	T09A workshop	8	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	T13A workshop	8	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	Prep	8	1 hours	PAY DMPR STD
+COMP1234	1000004	John Backus	Weekly meeting	8	1 hours	PAY MTG STD
+COMP1234	1000004	John Backus	T09A workshop	9	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	T13A workshop	9	2 hours	PAY DEMO
+COMP1234	1000004	John Backus	Prep	9	1 hours	PAY DMPR STD
+COMP1234	1000004	John Backus	Weekly meeting	9	1 hours	PAY MTG STD
+COMP1234	1000007	Ken Thompson	W09A workshop	1	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	W13A workshop	1	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	Prep	1	1 hours	PAY DMPR STD
+COMP1234	1000007	Ken Thompson	Weekly meeting	1	1 hours	PAY MTG STD
+COMP1234	1000007	Ken Thompson	W09A workshop	2	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	W13A workshop	2	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	Prep	2	1 hours	PAY DMPR STD
+COMP1234	1000007	Ken Thompson	Weekly meeting	2	1 hours	PAY MTG STD
+COMP1234	1000007	Ken Thompson	W09A workshop	3	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	W13A workshop	3	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	Prep	3	1 hours	PAY DMPR STD
+COMP1234	1000007	Ken Thompson	Weekly meeting	3	1 hours	PAY MTG STD
+COMP1234	1000007	Ken Thompson	W09A workshop	4	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	W13A workshop	4	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	Prep	4	1 hours	PAY DMPR STD
+COMP1234	1000007	Ken Thompson	Weekly meeting	4	1 hours	PAY MTG STD
+COMP1234	1000007	Ken Thompson	W09A workshop	5	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	W13A workshop	5	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	Prep	5	1 hours	PAY DMPR STD
+COMP1234	1000007	Ken Thompson	Weekly meeting	5	1 hours	PAY MTG STD
+COMP1234	1000007	Ken Thompson	Assign1 marking	6	3 hours	PAY MARK STD
+COMP1234	1000007	Ken Thompson	W09A workshop	7	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	W13A workshop	7	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	Prep	7	1 hours	PAY DMPR STD
+COMP1234	1000007	Ken Thompson	Assign1 marking	7	3 hours	PAY MARK STD
+COMP1234	1000007	Ken Thompson	Weekly meeting	7	1 hours	PAY MTG STD
+COMP1234	1000007	Ken Thompson	W09A workshop	8	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	W13A workshop	8	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	Prep	8	1 hours	PAY DMPR STD
+COMP1234	1000007	Ken Thompson	Weekly meeting	8	1 hours	PAY MTG STD
+COMP1234	1000007	Ken Thompson	W09A workshop	9	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	W13A workshop	9	2 hours	PAY DEMO
+COMP1234	1000007	Ken Thompson	Prep	9	1 hours	PAY DMPR STD
+COMP1234	1000007	Ken Thompson	Weekly meeting	9	1 hours	PAY MTG STD
+COMP1234	1000008	Margaret Hamilton	W09A workshop	1	2 hours	PAY DEMO
+COMP1234	1000008	Margaret Hamilton	Prep	1	1 hours	PAY DMPR STD
+COMP1234	1000008	Margaret Hamilton	Weekly meeting	1	1 hours	PAY MTG STD
+COMP1234	1000008	Margaret Hamilton	W09A workshop	2	2 hours	PAY DEMO
+COMP1234	1000008	Margaret Hamilton	Prep	2	1 hours	PAY DMPR STD
+COMP1234	1000008	Margaret Hamilton	Weekly meeting	2	1 hours	PAY MTG STD
+COMP1234	1000008	Margaret Hamilton	W09A workshop	3	2 hours	PAY DEMO
+COMP1234	1000008	Margaret Hamilton	Prep	3	1 hours	PAY DMPR STD
+COMP1234	1000008	Margaret Hamilton	Weekly meeting	3	1 hours	PAY MTG STD
+COMP1234	1000008	Margaret Hamilton	W09A workshop	4	2 hours	PAY DEMO
+COMP1234	1000008	Margaret Hamilton	Prep	4	1 hours	PAY DMPR STD
+COMP1234	1000008	Margaret Hamilton	Weekly meeting	4	1 hours	PAY MTG STD
+COMP1234	1000008	Margaret Hamilton	W09A workshop	5	2 hours	PAY DEMO
+COMP1234	1000008	Margaret Hamilton	Prep	5	1 hours	PAY DMPR STD
+COMP1234	1000008	Margaret Hamilton	Weekly meeting	5	1 hours	PAY MTG STD
+COMP1234	1000008	Margaret Hamilton	Assign1 marking	6	3 hours	PAY MARK STD
+COMP1234	1000008	Margaret Hamilton	W09A workshop	7	2 hours	PAY DEMO
+COMP1234	1000008	Margaret Hamilton	Prep	7	1 hours	PAY DMPR STD
+COMP1234	1000008	Margaret Hamilton	Assign1 marking	7	3 hours	PAY MARK STD
+COMP1234	1000008	Margaret Hamilton	Weekly meeting	7	1 hours	PAY MTG STD
+COMP1234	1000008	Margaret Hamilton	W09A workshop	8	2 hours	PAY DEMO
+COMP1234	1000008	Margaret Hamilton	Prep	8	1 hours	PAY DMPR STD
+COMP1234	1000008	Margaret Hamilton	Weekly meeting	8	1 hours	PAY MTG STD
+COMP1234	1000008	Margaret Hamilton	W09A workshop	9	2 hours	PAY DEMO
+COMP1234	1000008	Margaret Hamilton	Prep	9	1 hours	PAY DMPR STD
+COMP1234	1000008	Margaret Hamilton	Weekly meeting	9	1 hours	PAY MTG STD

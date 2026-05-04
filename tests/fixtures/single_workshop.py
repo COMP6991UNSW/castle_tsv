@@ -1,0 +1,8 @@
+"""One workshop, one week, two tutors."""
+from castle_tsv import init, tutor, workshop, flush
+
+init("TEST1000", [1])
+a = tutor("Alice Smith", "z1111111")
+b = tutor("Bob Jones", "z2222222")
+workshop("W09A", a, b)
+flush()

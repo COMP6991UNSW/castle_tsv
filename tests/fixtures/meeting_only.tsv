@@ -1,0 +1,10 @@
+COURSE_CODE	CASUAL_ZID	CASUAL_NAME	ACTIVITY_DESCRIPTION	WEEKS	VARIATION_HOURS	PAYCODE
+TEST1000	1111111	Alice Smith	Weekly standup	1	1 hours	PAY MTG STD
+TEST1000	1111111	Alice Smith	Weekly standup	2	1 hours	PAY MTG STD
+TEST1000	1111111	Alice Smith	Weekly standup	3	1 hours	PAY MTG STD
+TEST1000	2222222	Bob Jones	Weekly standup	1	1 hours	PAY MTG STD
+TEST1000	2222222	Bob Jones	Weekly standup	2	1 hours	PAY MTG STD
+TEST1000	2222222	Bob Jones	Weekly standup	3	1 hours	PAY MTG STD
+TEST1000	3333333	Carol White	Weekly standup	1	1 hours	PAY MTG STD
+TEST1000	3333333	Carol White	Weekly standup	2	1 hours	PAY MTG STD
+TEST1000	3333333	Carol White	Weekly standup	3	1 hours	PAY MTG STD
